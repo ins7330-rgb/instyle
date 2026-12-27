@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>인스타일 — 출력의 선명함이 가게의 얼굴입니다 | 청주 금천동 (insprint.kr)</title>
+<title>인스타일 — 신속한 출력이 가게의 얼굴입니다 | 청주 금천동 (insprint.kr)</title>
 <meta name="description" content="청주 금천동 현수막·실사출력 워크숍 인스타일. 규격 현수막 실시간 견적 계산기, 공사현수막, 배너, 썬팅시트지, 솔벤스티커, 공로감사패.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -108,11 +108,14 @@ ul{margin:0;padding:0;list-style:none}
 .btn-dark-ghost{background:rgba(255,255,255,.06);color:#fff;border-color:var(--line-2)}
 .btn-dark-ghost:hover{background:rgba(255,255,255,.12)}
 .btn svg{width:18px;height:18px;flex-shrink:0}
-.hero-stats{display:flex;flex-wrap:wrap;gap:14px 36px;margin-top:38px;padding-top:22px;border-top:1px solid var(--line)}
-.hero-stat{display:flex;flex-direction:column;line-height:1.1}
-.hero-stat .n{font-family:var(--num);font-size:34px;color:var(--amber);letter-spacing:.02em}
+.hero-stats{display:flex;flex-direction:column;gap:14px;margin-top:34px;padding-top:22px;border-top:1px solid var(--line)}
+.hero-stat{display:flex;flex-direction:column;line-height:1.25}
+.hero-stat .stat-row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.hero-stat .n{font-family:var(--num);font-size:32px;color:var(--amber);letter-spacing:.02em;line-height:1}
 .hero-stat .n.cy{color:var(--cyan)}
-.hero-stat small{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.03em;margin-top:5px}
+.hero-stat .stat-title{font-size:13px;font-weight:700;color:#fff;letter-spacing:.01em}
+.hero-stat small{font-size:13px;font-weight:500;color:var(--muted);letter-spacing:.01em;margin-top:4px;line-height:1.45}
+.hero-stat .hours-val{font-family:var(--num);font-size:28px;color:#fff;letter-spacing:.04em;line-height:1.1;margin-top:2px}
 
 /* poster stack */
 .hero-side{position:relative;min-height:420px}
@@ -438,11 +441,7 @@ ul{margin:0;padding:0;list-style:none}
     <div class="hero-glow" aria-hidden="true"></div>
     <div class="container hero-inner">
       <div>
-        <div class="hero-tags">
-          <span class="tag-live"><i aria-hidden="true"></i>CHUNGJU · GEUMCHEON-DONG</span>
-          <span class="tag-line">BANNER / PRINT WORKSHOP</span>
-        </div>
-        <h1 id="hero-title">출력의 <span class="amber">선명함</span>이<br>가게의 <span class="cyan">얼굴</span>입니다.</h1>
+        <h1 id="hero-title"><span class="amber">신속한</span> 출력이<br>가게의 <span class="cyan">얼굴</span>입니다.</h1>
         <p class="hero-lead">현수막·배너·썬팅시트지·솔벤스티커·공로감사패. 규격 단가는 계산기로 3초 만에 확인하고, <strong>공사현수막</strong>까지 전화 한 통으로 끝내세요.</p>
         <div class="hero-actions">
           <a class="btn btn-amber" href="#quote">견적 계산기 열기
@@ -454,9 +453,18 @@ ul{margin:0;padding:0;list-style:none}
           </a>
         </div>
         <div class="hero-stats">
-          <div class="hero-stat"><span class="n">05</span><small>취급 품목</small></div>
-          <div class="hero-stat"><span class="n cy">4+1</span><small>규격 4종 + 12월 이벤트</small></div>
-          <div class="hero-stat"><span class="n">09—19</span><small>영업시간 · 토요일 전화상담</small></div>
+          <div class="hero-stat">
+            <div class="stat-row">
+              <span class="n">05</span>
+              <span class="stat-title">취급 품목</span>
+            </div>
+            <small>현수막 · 배너 · 썬팅시트 · 솔벤스티커 · 감사·공로패</small>
+          </div>
+          <div class="hero-stat">
+            <span class="stat-title">영업시간</span>
+            <span class="hours-val">09:00 ~ 19:00</span>
+            <small>토요일 전화상담</small>
+          </div>
         </div>
       </div>
 
